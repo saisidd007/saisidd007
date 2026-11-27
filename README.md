@@ -48,7 +48,7 @@ education:
   degree: B.Tech CSE
   university: Amrita Vishwa Vidyapeetham
   years: 2024 — 2028
-  cgpa: 9.17 / 10.0
+  
 
 mode: learning-by-building
 motto: "Understand first. Build next."
