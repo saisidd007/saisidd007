@@ -26,17 +26,16 @@
 <table>
 <tr>
 <td width="58%" valign="top">
+I'm **Siddharth** — a Computer Science undergraduate interested in building intelligent systems, scalable backend architectures, and meaningful web applications.
 
-I'm **Siddhartha** — a Computer Science undergrad who enjoys building at the intersection of **AI, backend systems, and the web**.
+I enjoy understanding how things work beneath the surface — from the logic powering an application to the systems that make it reliable and scalable. I like experimenting with new technologies, solving engineering problems, and turning ideas into practical products.
 
-I’m the kind of person who likes to open the black box, understand what’s happening underneath, and then build something useful with it. Right now, I’m spending my time learning deeply, experimenting often, and getting better at turning ideas into systems that feel clean and intentional.
+**Currently exploring**
 
-<br/>
-
-**Currently tuning into**
-- Agentic AI systems & LLM workflows
-- Backend architecture and system design
-- Building products that are simple on the surface, solid underneath
+- Agentic AI, LLMs, and intelligent workflows
+- Backend engineering and distributed systems
+- Machine Learning and practical AI applications
+- Building scalable products with clean architecture
 
 </td>
 <td width="42%" valign="top">
