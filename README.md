@@ -12,6 +12,7 @@
 <a href="https://github.com/saisidd007"><img src="https://img.shields.io/badge/GitHub-saisidd007-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:siddhuhis@gmail.com"><img src="https://img.shields.io/badge/Email-siddhuhis%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Chennai%2C_India-111827?style=flat-square&logo=googlemaps&logoColor=A78BFA" alt="Location" />
+<img src="https://komarev.com/ghpvc/?username=saisidd007&style=flat-square&color=7c3aed&label=Profile+Views" alt="Profile views" />
 
 </div>
 
